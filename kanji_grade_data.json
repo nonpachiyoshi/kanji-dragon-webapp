@@ -1,0 +1,5154 @@
+{
+  "counts": {
+    "1": 80,
+    "2": 160,
+    "3": 200,
+    "4": 202,
+    "5": 193,
+    "6": 191
+  },
+  "grades": {
+    "1": [
+      {
+        "kanji": "一",
+        "reading": "ひと",
+        "grade": 1
+      },
+      {
+        "kanji": "右",
+        "reading": "みぎ",
+        "grade": 1
+      },
+      {
+        "kanji": "雨",
+        "reading": "あめ",
+        "grade": 1
+      },
+      {
+        "kanji": "円",
+        "reading": "まるい",
+        "grade": 1
+      },
+      {
+        "kanji": "王",
+        "reading": "おう",
+        "grade": 1
+      },
+      {
+        "kanji": "音",
+        "reading": "おと",
+        "grade": 1
+      },
+      {
+        "kanji": "下",
+        "reading": "した",
+        "grade": 1
+      },
+      {
+        "kanji": "火",
+        "reading": "ひ",
+        "grade": 1
+      },
+      {
+        "kanji": "花",
+        "reading": "はな",
+        "grade": 1
+      },
+      {
+        "kanji": "貝",
+        "reading": "かい",
+        "grade": 1
+      },
+      {
+        "kanji": "学",
+        "reading": "まなぶ",
+        "grade": 1
+      },
+      {
+        "kanji": "気",
+        "reading": "き",
+        "grade": 1
+      },
+      {
+        "kanji": "九",
+        "reading": "ここの",
+        "grade": 1
+      },
+      {
+        "kanji": "休",
+        "reading": "やすむ",
+        "grade": 1
+      },
+      {
+        "kanji": "玉",
+        "reading": "たま",
+        "grade": 1
+      },
+      {
+        "kanji": "金",
+        "reading": "かね",
+        "grade": 1
+      },
+      {
+        "kanji": "空",
+        "reading": "そら",
+        "grade": 1
+      },
+      {
+        "kanji": "月",
+        "reading": "つき",
+        "grade": 1
+      },
+      {
+        "kanji": "犬",
+        "reading": "いぬ",
+        "grade": 1
+      },
+      {
+        "kanji": "見",
+        "reading": "みる",
+        "grade": 1
+      },
+      {
+        "kanji": "五",
+        "reading": "いつ",
+        "grade": 1
+      },
+      {
+        "kanji": "口",
+        "reading": "くち",
+        "grade": 1
+      },
+      {
+        "kanji": "校",
+        "reading": "こう",
+        "grade": 1
+      },
+      {
+        "kanji": "左",
+        "reading": "ひだり",
+        "grade": 1
+      },
+      {
+        "kanji": "三",
+        "reading": "み",
+        "grade": 1
+      },
+      {
+        "kanji": "山",
+        "reading": "やま",
+        "grade": 1
+      },
+      {
+        "kanji": "子",
+        "reading": "こ",
+        "grade": 1
+      },
+      {
+        "kanji": "四",
+        "reading": "よ",
+        "grade": 1
+      },
+      {
+        "kanji": "糸",
+        "reading": "いと",
+        "grade": 1
+      },
+      {
+        "kanji": "字",
+        "reading": "あざ",
+        "grade": 1
+      },
+      {
+        "kanji": "耳",
+        "reading": "みみ",
+        "grade": 1
+      },
+      {
+        "kanji": "七",
+        "reading": "なな",
+        "grade": 1
+      },
+      {
+        "kanji": "車",
+        "reading": "くるま",
+        "grade": 1
+      },
+      {
+        "kanji": "手",
+        "reading": "て",
+        "grade": 1
+      },
+      {
+        "kanji": "十",
+        "reading": "とお",
+        "grade": 1
+      },
+      {
+        "kanji": "出",
+        "reading": "でる",
+        "grade": 1
+      },
+      {
+        "kanji": "女",
+        "reading": "おんな",
+        "grade": 1
+      },
+      {
+        "kanji": "小",
+        "reading": "ちいさい",
+        "grade": 1
+      },
+      {
+        "kanji": "上",
+        "reading": "うえ",
+        "grade": 1
+      },
+      {
+        "kanji": "森",
+        "reading": "もり",
+        "grade": 1
+      },
+      {
+        "kanji": "人",
+        "reading": "ひと",
+        "grade": 1
+      },
+      {
+        "kanji": "水",
+        "reading": "みず",
+        "grade": 1
+      },
+      {
+        "kanji": "正",
+        "reading": "ただしい",
+        "grade": 1
+      },
+      {
+        "kanji": "生",
+        "reading": "いきる",
+        "grade": 1
+      },
+      {
+        "kanji": "青",
+        "reading": "あお",
+        "grade": 1
+      },
+      {
+        "kanji": "夕",
+        "reading": "ゆう",
+        "grade": 1
+      },
+      {
+        "kanji": "石",
+        "reading": "いし",
+        "grade": 1
+      },
+      {
+        "kanji": "赤",
+        "reading": "あか",
+        "grade": 1
+      },
+      {
+        "kanji": "千",
+        "reading": "ち",
+        "grade": 1
+      },
+      {
+        "kanji": "川",
+        "reading": "かわ",
+        "grade": 1
+      },
+      {
+        "kanji": "先",
+        "reading": "さき",
+        "grade": 1
+      },
+      {
+        "kanji": "早",
+        "reading": "はやい",
+        "grade": 1
+      },
+      {
+        "kanji": "草",
+        "reading": "くさ",
+        "grade": 1
+      },
+      {
+        "kanji": "足",
+        "reading": "あし",
+        "grade": 1
+      },
+      {
+        "kanji": "村",
+        "reading": "むら",
+        "grade": 1
+      },
+      {
+        "kanji": "大",
+        "reading": "おお",
+        "grade": 1
+      },
+      {
+        "kanji": "男",
+        "reading": "おとこ",
+        "grade": 1
+      },
+      {
+        "kanji": "竹",
+        "reading": "たけ",
+        "grade": 1
+      },
+      {
+        "kanji": "中",
+        "reading": "なか",
+        "grade": 1
+      },
+      {
+        "kanji": "虫",
+        "reading": "むし",
+        "grade": 1
+      },
+      {
+        "kanji": "町",
+        "reading": "まち",
+        "grade": 1
+      },
+      {
+        "kanji": "天",
+        "reading": "あめ",
+        "grade": 1
+      },
+      {
+        "kanji": "田",
+        "reading": "た",
+        "grade": 1
+      },
+      {
+        "kanji": "土",
+        "reading": "つち",
+        "grade": 1
+      },
+      {
+        "kanji": "二",
+        "reading": "ふた",
+        "grade": 1
+      },
+      {
+        "kanji": "日",
+        "reading": "ひ",
+        "grade": 1
+      },
+      {
+        "kanji": "入",
+        "reading": "いる",
+        "grade": 1
+      },
+      {
+        "kanji": "年",
+        "reading": "とし",
+        "grade": 1
+      },
+      {
+        "kanji": "白",
+        "reading": "しろ",
+        "grade": 1
+      },
+      {
+        "kanji": "八",
+        "reading": "や",
+        "grade": 1
+      },
+      {
+        "kanji": "百",
+        "reading": "ひゃく",
+        "grade": 1
+      },
+      {
+        "kanji": "文",
+        "reading": "ふみ",
+        "grade": 1
+      },
+      {
+        "kanji": "木",
+        "reading": "き",
+        "grade": 1
+      },
+      {
+        "kanji": "本",
+        "reading": "もと",
+        "grade": 1
+      },
+      {
+        "kanji": "名",
+        "reading": "な",
+        "grade": 1
+      },
+      {
+        "kanji": "目",
+        "reading": "め",
+        "grade": 1
+      },
+      {
+        "kanji": "立",
+        "reading": "たつ",
+        "grade": 1
+      },
+      {
+        "kanji": "力",
+        "reading": "ちから",
+        "grade": 1
+      },
+      {
+        "kanji": "林",
+        "reading": "はやし",
+        "grade": 1
+      },
+      {
+        "kanji": "六",
+        "reading": "む",
+        "grade": 1
+      }
+    ],
+    "2": [
+      {
+        "kanji": "引",
+        "reading": "ひく",
+        "grade": 2
+      },
+      {
+        "kanji": "羽",
+        "reading": "は",
+        "grade": 2
+      },
+      {
+        "kanji": "雲",
+        "reading": "くも",
+        "grade": 2
+      },
+      {
+        "kanji": "園",
+        "reading": "その",
+        "grade": 2
+      },
+      {
+        "kanji": "遠",
+        "reading": "とおい",
+        "grade": 2
+      },
+      {
+        "kanji": "何",
+        "reading": "なに",
+        "grade": 2
+      },
+      {
+        "kanji": "科",
+        "reading": "か",
+        "grade": 2
+      },
+      {
+        "kanji": "夏",
+        "reading": "なつ",
+        "grade": 2
+      },
+      {
+        "kanji": "家",
+        "reading": "いえ",
+        "grade": 2
+      },
+      {
+        "kanji": "歌",
+        "reading": "うた",
+        "grade": 2
+      },
+      {
+        "kanji": "画",
+        "reading": "が",
+        "grade": 2
+      },
+      {
+        "kanji": "回",
+        "reading": "まわる",
+        "grade": 2
+      },
+      {
+        "kanji": "会",
+        "reading": "あう",
+        "grade": 2
+      },
+      {
+        "kanji": "海",
+        "reading": "うみ",
+        "grade": 2
+      },
+      {
+        "kanji": "絵",
+        "reading": "かい",
+        "grade": 2
+      },
+      {
+        "kanji": "外",
+        "reading": "そと",
+        "grade": 2
+      },
+      {
+        "kanji": "角",
+        "reading": "かど",
+        "grade": 2
+      },
+      {
+        "kanji": "楽",
+        "reading": "たのしい",
+        "grade": 2
+      },
+      {
+        "kanji": "活",
+        "reading": "かつ",
+        "grade": 2
+      },
+      {
+        "kanji": "間",
+        "reading": "あいだ",
+        "grade": 2
+      },
+      {
+        "kanji": "丸",
+        "reading": "まる",
+        "grade": 2
+      },
+      {
+        "kanji": "岩",
+        "reading": "いわ",
+        "grade": 2
+      },
+      {
+        "kanji": "顔",
+        "reading": "かお",
+        "grade": 2
+      },
+      {
+        "kanji": "汽",
+        "reading": "き",
+        "grade": 2
+      },
+      {
+        "kanji": "記",
+        "reading": "しるす",
+        "grade": 2
+      },
+      {
+        "kanji": "帰",
+        "reading": "かえる",
+        "grade": 2
+      },
+      {
+        "kanji": "弓",
+        "reading": "ゆみ",
+        "grade": 2
+      },
+      {
+        "kanji": "牛",
+        "reading": "うし",
+        "grade": 2
+      },
+      {
+        "kanji": "魚",
+        "reading": "うお",
+        "grade": 2
+      },
+      {
+        "kanji": "京",
+        "reading": "きょう",
+        "grade": 2
+      },
+      {
+        "kanji": "強",
+        "reading": "つよい",
+        "grade": 2
+      },
+      {
+        "kanji": "教",
+        "reading": "おしえる",
+        "grade": 2
+      },
+      {
+        "kanji": "近",
+        "reading": "ちかい",
+        "grade": 2
+      },
+      {
+        "kanji": "兄",
+        "reading": "あに",
+        "grade": 2
+      },
+      {
+        "kanji": "形",
+        "reading": "かた",
+        "grade": 2
+      },
+      {
+        "kanji": "計",
+        "reading": "はかる",
+        "grade": 2
+      },
+      {
+        "kanji": "元",
+        "reading": "もと",
+        "grade": 2
+      },
+      {
+        "kanji": "言",
+        "reading": "いう",
+        "grade": 2
+      },
+      {
+        "kanji": "原",
+        "reading": "はら",
+        "grade": 2
+      },
+      {
+        "kanji": "戸",
+        "reading": "と",
+        "grade": 2
+      },
+      {
+        "kanji": "古",
+        "reading": "ふるい",
+        "grade": 2
+      },
+      {
+        "kanji": "午",
+        "reading": "ご",
+        "grade": 2
+      },
+      {
+        "kanji": "後",
+        "reading": "のち",
+        "grade": 2
+      },
+      {
+        "kanji": "語",
+        "reading": "かたる",
+        "grade": 2
+      },
+      {
+        "kanji": "工",
+        "reading": "こう",
+        "grade": 2
+      },
+      {
+        "kanji": "公",
+        "reading": "おおやけ",
+        "grade": 2
+      },
+      {
+        "kanji": "広",
+        "reading": "ひろい",
+        "grade": 2
+      },
+      {
+        "kanji": "交",
+        "reading": "まじわる",
+        "grade": 2
+      },
+      {
+        "kanji": "光",
+        "reading": "ひかる",
+        "grade": 2
+      },
+      {
+        "kanji": "考",
+        "reading": "かんがえる",
+        "grade": 2
+      },
+      {
+        "kanji": "行",
+        "reading": "いく",
+        "grade": 2
+      },
+      {
+        "kanji": "高",
+        "reading": "たかい",
+        "grade": 2
+      },
+      {
+        "kanji": "黄",
+        "reading": "き",
+        "grade": 2
+      },
+      {
+        "kanji": "合",
+        "reading": "あう",
+        "grade": 2
+      },
+      {
+        "kanji": "谷",
+        "reading": "たに",
+        "grade": 2
+      },
+      {
+        "kanji": "国",
+        "reading": "くに",
+        "grade": 2
+      },
+      {
+        "kanji": "黒",
+        "reading": "くろ",
+        "grade": 2
+      },
+      {
+        "kanji": "今",
+        "reading": "いま",
+        "grade": 2
+      },
+      {
+        "kanji": "才",
+        "reading": "さい",
+        "grade": 2
+      },
+      {
+        "kanji": "細",
+        "reading": "ほそい",
+        "grade": 2
+      },
+      {
+        "kanji": "作",
+        "reading": "つくる",
+        "grade": 2
+      },
+      {
+        "kanji": "算",
+        "reading": "さん",
+        "grade": 2
+      },
+      {
+        "kanji": "止",
+        "reading": "とまる",
+        "grade": 2
+      },
+      {
+        "kanji": "市",
+        "reading": "いち",
+        "grade": 2
+      },
+      {
+        "kanji": "矢",
+        "reading": "や",
+        "grade": 2
+      },
+      {
+        "kanji": "姉",
+        "reading": "あね",
+        "grade": 2
+      },
+      {
+        "kanji": "思",
+        "reading": "おもう",
+        "grade": 2
+      },
+      {
+        "kanji": "紙",
+        "reading": "かみ",
+        "grade": 2
+      },
+      {
+        "kanji": "寺",
+        "reading": "てら",
+        "grade": 2
+      },
+      {
+        "kanji": "自",
+        "reading": "みずから",
+        "grade": 2
+      },
+      {
+        "kanji": "時",
+        "reading": "とき",
+        "grade": 2
+      },
+      {
+        "kanji": "室",
+        "reading": "むろ",
+        "grade": 2
+      },
+      {
+        "kanji": "社",
+        "reading": "やしろ",
+        "grade": 2
+      },
+      {
+        "kanji": "弱",
+        "reading": "よわい",
+        "grade": 2
+      },
+      {
+        "kanji": "首",
+        "reading": "くび",
+        "grade": 2
+      },
+      {
+        "kanji": "秋",
+        "reading": "あき",
+        "grade": 2
+      },
+      {
+        "kanji": "週",
+        "reading": "しゅう",
+        "grade": 2
+      },
+      {
+        "kanji": "春",
+        "reading": "はる",
+        "grade": 2
+      },
+      {
+        "kanji": "書",
+        "reading": "かく",
+        "grade": 2
+      },
+      {
+        "kanji": "少",
+        "reading": "すくない",
+        "grade": 2
+      },
+      {
+        "kanji": "場",
+        "reading": "ば",
+        "grade": 2
+      },
+      {
+        "kanji": "色",
+        "reading": "いろ",
+        "grade": 2
+      },
+      {
+        "kanji": "食",
+        "reading": "くう",
+        "grade": 2
+      },
+      {
+        "kanji": "心",
+        "reading": "こころ",
+        "grade": 2
+      },
+      {
+        "kanji": "新",
+        "reading": "あたらしい",
+        "grade": 2
+      },
+      {
+        "kanji": "親",
+        "reading": "おや",
+        "grade": 2
+      },
+      {
+        "kanji": "図",
+        "reading": "はかる",
+        "grade": 2
+      },
+      {
+        "kanji": "数",
+        "reading": "かず",
+        "grade": 2
+      },
+      {
+        "kanji": "西",
+        "reading": "にし",
+        "grade": 2
+      },
+      {
+        "kanji": "声",
+        "reading": "こえ",
+        "grade": 2
+      },
+      {
+        "kanji": "星",
+        "reading": "ほし",
+        "grade": 2
+      },
+      {
+        "kanji": "晴",
+        "reading": "はれる",
+        "grade": 2
+      },
+      {
+        "kanji": "切",
+        "reading": "きる",
+        "grade": 2
+      },
+      {
+        "kanji": "雪",
+        "reading": "ゆき",
+        "grade": 2
+      },
+      {
+        "kanji": "船",
+        "reading": "ふね",
+        "grade": 2
+      },
+      {
+        "kanji": "線",
+        "reading": "せん",
+        "grade": 2
+      },
+      {
+        "kanji": "前",
+        "reading": "まえ",
+        "grade": 2
+      },
+      {
+        "kanji": "組",
+        "reading": "くむ",
+        "grade": 2
+      },
+      {
+        "kanji": "走",
+        "reading": "はしる",
+        "grade": 2
+      },
+      {
+        "kanji": "多",
+        "reading": "おおい",
+        "grade": 2
+      },
+      {
+        "kanji": "太",
+        "reading": "ふとい",
+        "grade": 2
+      },
+      {
+        "kanji": "体",
+        "reading": "からだ",
+        "grade": 2
+      },
+      {
+        "kanji": "台",
+        "reading": "だい",
+        "grade": 2
+      },
+      {
+        "kanji": "地",
+        "reading": "ち",
+        "grade": 2
+      },
+      {
+        "kanji": "池",
+        "reading": "いけ",
+        "grade": 2
+      },
+      {
+        "kanji": "知",
+        "reading": "しる",
+        "grade": 2
+      },
+      {
+        "kanji": "茶",
+        "reading": "ちゃ",
+        "grade": 2
+      },
+      {
+        "kanji": "昼",
+        "reading": "ひる",
+        "grade": 2
+      },
+      {
+        "kanji": "長",
+        "reading": "ながい",
+        "grade": 2
+      },
+      {
+        "kanji": "鳥",
+        "reading": "とり",
+        "grade": 2
+      },
+      {
+        "kanji": "朝",
+        "reading": "あさ",
+        "grade": 2
+      },
+      {
+        "kanji": "直",
+        "reading": "ただちに",
+        "grade": 2
+      },
+      {
+        "kanji": "通",
+        "reading": "とおる",
+        "grade": 2
+      },
+      {
+        "kanji": "弟",
+        "reading": "おとうと",
+        "grade": 2
+      },
+      {
+        "kanji": "店",
+        "reading": "みせ",
+        "grade": 2
+      },
+      {
+        "kanji": "点",
+        "reading": "てん",
+        "grade": 2
+      },
+      {
+        "kanji": "電",
+        "reading": "でん",
+        "grade": 2
+      },
+      {
+        "kanji": "刀",
+        "reading": "かたな",
+        "grade": 2
+      },
+      {
+        "kanji": "冬",
+        "reading": "ふゆ",
+        "grade": 2
+      },
+      {
+        "kanji": "当",
+        "reading": "あたる",
+        "grade": 2
+      },
+      {
+        "kanji": "東",
+        "reading": "ひがし",
+        "grade": 2
+      },
+      {
+        "kanji": "答",
+        "reading": "こたえる",
+        "grade": 2
+      },
+      {
+        "kanji": "頭",
+        "reading": "あたま",
+        "grade": 2
+      },
+      {
+        "kanji": "同",
+        "reading": "おなじ",
+        "grade": 2
+      },
+      {
+        "kanji": "道",
+        "reading": "みち",
+        "grade": 2
+      },
+      {
+        "kanji": "読",
+        "reading": "よむ",
+        "grade": 2
+      },
+      {
+        "kanji": "内",
+        "reading": "うち",
+        "grade": 2
+      },
+      {
+        "kanji": "南",
+        "reading": "みなみ",
+        "grade": 2
+      },
+      {
+        "kanji": "肉",
+        "reading": "にく",
+        "grade": 2
+      },
+      {
+        "kanji": "馬",
+        "reading": "うま",
+        "grade": 2
+      },
+      {
+        "kanji": "売",
+        "reading": "うる",
+        "grade": 2
+      },
+      {
+        "kanji": "買",
+        "reading": "かう",
+        "grade": 2
+      },
+      {
+        "kanji": "麦",
+        "reading": "むぎ",
+        "grade": 2
+      },
+      {
+        "kanji": "半",
+        "reading": "なかば",
+        "grade": 2
+      },
+      {
+        "kanji": "番",
+        "reading": "ばん",
+        "grade": 2
+      },
+      {
+        "kanji": "父",
+        "reading": "ちち",
+        "grade": 2
+      },
+      {
+        "kanji": "風",
+        "reading": "かぜ",
+        "grade": 2
+      },
+      {
+        "kanji": "分",
+        "reading": "わける",
+        "grade": 2
+      },
+      {
+        "kanji": "聞",
+        "reading": "きく",
+        "grade": 2
+      },
+      {
+        "kanji": "米",
+        "reading": "こめ",
+        "grade": 2
+      },
+      {
+        "kanji": "歩",
+        "reading": "あるく",
+        "grade": 2
+      },
+      {
+        "kanji": "母",
+        "reading": "はは",
+        "grade": 2
+      },
+      {
+        "kanji": "方",
+        "reading": "かた",
+        "grade": 2
+      },
+      {
+        "kanji": "北",
+        "reading": "きた",
+        "grade": 2
+      },
+      {
+        "kanji": "毎",
+        "reading": "まい",
+        "grade": 2
+      },
+      {
+        "kanji": "妹",
+        "reading": "いもうと",
+        "grade": 2
+      },
+      {
+        "kanji": "万",
+        "reading": "まん",
+        "grade": 2
+      },
+      {
+        "kanji": "明",
+        "reading": "あかり",
+        "grade": 2
+      },
+      {
+        "kanji": "鳴",
+        "reading": "なく",
+        "grade": 2
+      },
+      {
+        "kanji": "毛",
+        "reading": "け",
+        "grade": 2
+      },
+      {
+        "kanji": "門",
+        "reading": "かど",
+        "grade": 2
+      },
+      {
+        "kanji": "夜",
+        "reading": "よ",
+        "grade": 2
+      },
+      {
+        "kanji": "野",
+        "reading": "の",
+        "grade": 2
+      },
+      {
+        "kanji": "友",
+        "reading": "とも",
+        "grade": 2
+      },
+      {
+        "kanji": "用",
+        "reading": "もちいる",
+        "grade": 2
+      },
+      {
+        "kanji": "曜",
+        "reading": "よう",
+        "grade": 2
+      },
+      {
+        "kanji": "来",
+        "reading": "くる",
+        "grade": 2
+      },
+      {
+        "kanji": "里",
+        "reading": "さと",
+        "grade": 2
+      },
+      {
+        "kanji": "理",
+        "reading": "り",
+        "grade": 2
+      },
+      {
+        "kanji": "話",
+        "reading": "はなす",
+        "grade": 2
+      }
+    ],
+    "3": [
+      {
+        "kanji": "悪",
+        "reading": "わるい",
+        "grade": 3
+      },
+      {
+        "kanji": "安",
+        "reading": "やすい",
+        "grade": 3
+      },
+      {
+        "kanji": "暗",
+        "reading": "くらい",
+        "grade": 3
+      },
+      {
+        "kanji": "医",
+        "reading": "い",
+        "grade": 3
+      },
+      {
+        "kanji": "委",
+        "reading": "ゆだねる",
+        "grade": 3
+      },
+      {
+        "kanji": "意",
+        "reading": "い",
+        "grade": 3
+      },
+      {
+        "kanji": "育",
+        "reading": "そだつ",
+        "grade": 3
+      },
+      {
+        "kanji": "員",
+        "reading": "いん",
+        "grade": 3
+      },
+      {
+        "kanji": "院",
+        "reading": "いん",
+        "grade": 3
+      },
+      {
+        "kanji": "飲",
+        "reading": "のむ",
+        "grade": 3
+      },
+      {
+        "kanji": "運",
+        "reading": "はこぶ",
+        "grade": 3
+      },
+      {
+        "kanji": "泳",
+        "reading": "およぐ",
+        "grade": 3
+      },
+      {
+        "kanji": "駅",
+        "reading": "えき",
+        "grade": 3
+      },
+      {
+        "kanji": "央",
+        "reading": "おう",
+        "grade": 3
+      },
+      {
+        "kanji": "横",
+        "reading": "よこ",
+        "grade": 3
+      },
+      {
+        "kanji": "屋",
+        "reading": "や",
+        "grade": 3
+      },
+      {
+        "kanji": "温",
+        "reading": "あたたか",
+        "grade": 3
+      },
+      {
+        "kanji": "化",
+        "reading": "ばける",
+        "grade": 3
+      },
+      {
+        "kanji": "荷",
+        "reading": "に",
+        "grade": 3
+      },
+      {
+        "kanji": "界",
+        "reading": "かい",
+        "grade": 3
+      },
+      {
+        "kanji": "開",
+        "reading": "ひらく",
+        "grade": 3
+      },
+      {
+        "kanji": "階",
+        "reading": "かい",
+        "grade": 3
+      },
+      {
+        "kanji": "寒",
+        "reading": "さむい",
+        "grade": 3
+      },
+      {
+        "kanji": "感",
+        "reading": "かん",
+        "grade": 3
+      },
+      {
+        "kanji": "漢",
+        "reading": "かん",
+        "grade": 3
+      },
+      {
+        "kanji": "館",
+        "reading": "やかた",
+        "grade": 3
+      },
+      {
+        "kanji": "岸",
+        "reading": "きし",
+        "grade": 3
+      },
+      {
+        "kanji": "起",
+        "reading": "おきる",
+        "grade": 3
+      },
+      {
+        "kanji": "期",
+        "reading": "き",
+        "grade": 3
+      },
+      {
+        "kanji": "客",
+        "reading": "きゃく",
+        "grade": 3
+      },
+      {
+        "kanji": "究",
+        "reading": "きわめる",
+        "grade": 3
+      },
+      {
+        "kanji": "急",
+        "reading": "いそぐ",
+        "grade": 3
+      },
+      {
+        "kanji": "級",
+        "reading": "きゅう",
+        "grade": 3
+      },
+      {
+        "kanji": "宮",
+        "reading": "みや",
+        "grade": 3
+      },
+      {
+        "kanji": "球",
+        "reading": "たま",
+        "grade": 3
+      },
+      {
+        "kanji": "去",
+        "reading": "さる",
+        "grade": 3
+      },
+      {
+        "kanji": "橋",
+        "reading": "はし",
+        "grade": 3
+      },
+      {
+        "kanji": "業",
+        "reading": "わざ",
+        "grade": 3
+      },
+      {
+        "kanji": "曲",
+        "reading": "まがる",
+        "grade": 3
+      },
+      {
+        "kanji": "局",
+        "reading": "きょく",
+        "grade": 3
+      },
+      {
+        "kanji": "銀",
+        "reading": "ぎん",
+        "grade": 3
+      },
+      {
+        "kanji": "区",
+        "reading": "く",
+        "grade": 3
+      },
+      {
+        "kanji": "苦",
+        "reading": "くるしい",
+        "grade": 3
+      },
+      {
+        "kanji": "具",
+        "reading": "ぐ",
+        "grade": 3
+      },
+      {
+        "kanji": "君",
+        "reading": "きみ",
+        "grade": 3
+      },
+      {
+        "kanji": "係",
+        "reading": "かかる",
+        "grade": 3
+      },
+      {
+        "kanji": "軽",
+        "reading": "かるい",
+        "grade": 3
+      },
+      {
+        "kanji": "血",
+        "reading": "ち",
+        "grade": 3
+      },
+      {
+        "kanji": "決",
+        "reading": "きめる",
+        "grade": 3
+      },
+      {
+        "kanji": "研",
+        "reading": "とぐ",
+        "grade": 3
+      },
+      {
+        "kanji": "県",
+        "reading": "けん",
+        "grade": 3
+      },
+      {
+        "kanji": "庫",
+        "reading": "こ",
+        "grade": 3
+      },
+      {
+        "kanji": "湖",
+        "reading": "みずうみ",
+        "grade": 3
+      },
+      {
+        "kanji": "向",
+        "reading": "むく",
+        "grade": 3
+      },
+      {
+        "kanji": "幸",
+        "reading": "さいわい",
+        "grade": 3
+      },
+      {
+        "kanji": "港",
+        "reading": "みなと",
+        "grade": 3
+      },
+      {
+        "kanji": "号",
+        "reading": "ごう",
+        "grade": 3
+      },
+      {
+        "kanji": "根",
+        "reading": "ね",
+        "grade": 3
+      },
+      {
+        "kanji": "祭",
+        "reading": "まつる",
+        "grade": 3
+      },
+      {
+        "kanji": "皿",
+        "reading": "さら",
+        "grade": 3
+      },
+      {
+        "kanji": "仕",
+        "reading": "つかえる",
+        "grade": 3
+      },
+      {
+        "kanji": "死",
+        "reading": "しぬ",
+        "grade": 3
+      },
+      {
+        "kanji": "使",
+        "reading": "つかう",
+        "grade": 3
+      },
+      {
+        "kanji": "始",
+        "reading": "はじめる",
+        "grade": 3
+      },
+      {
+        "kanji": "指",
+        "reading": "ゆび",
+        "grade": 3
+      },
+      {
+        "kanji": "歯",
+        "reading": "は",
+        "grade": 3
+      },
+      {
+        "kanji": "詩",
+        "reading": "し",
+        "grade": 3
+      },
+      {
+        "kanji": "次",
+        "reading": "つぐ",
+        "grade": 3
+      },
+      {
+        "kanji": "事",
+        "reading": "こと",
+        "grade": 3
+      },
+      {
+        "kanji": "持",
+        "reading": "もつ",
+        "grade": 3
+      },
+      {
+        "kanji": "式",
+        "reading": "しき",
+        "grade": 3
+      },
+      {
+        "kanji": "実",
+        "reading": "み",
+        "grade": 3
+      },
+      {
+        "kanji": "写",
+        "reading": "うつす",
+        "grade": 3
+      },
+      {
+        "kanji": "者",
+        "reading": "もの",
+        "grade": 3
+      },
+      {
+        "kanji": "主",
+        "reading": "ぬし",
+        "grade": 3
+      },
+      {
+        "kanji": "守",
+        "reading": "まもる",
+        "grade": 3
+      },
+      {
+        "kanji": "取",
+        "reading": "とる",
+        "grade": 3
+      },
+      {
+        "kanji": "酒",
+        "reading": "さけ",
+        "grade": 3
+      },
+      {
+        "kanji": "受",
+        "reading": "うける",
+        "grade": 3
+      },
+      {
+        "kanji": "州",
+        "reading": "す",
+        "grade": 3
+      },
+      {
+        "kanji": "拾",
+        "reading": "ひろう",
+        "grade": 3
+      },
+      {
+        "kanji": "終",
+        "reading": "おわる",
+        "grade": 3
+      },
+      {
+        "kanji": "習",
+        "reading": "ならう",
+        "grade": 3
+      },
+      {
+        "kanji": "集",
+        "reading": "あつまる",
+        "grade": 3
+      },
+      {
+        "kanji": "住",
+        "reading": "すむ",
+        "grade": 3
+      },
+      {
+        "kanji": "重",
+        "reading": "え",
+        "grade": 3
+      },
+      {
+        "kanji": "宿",
+        "reading": "やど",
+        "grade": 3
+      },
+      {
+        "kanji": "所",
+        "reading": "ところ",
+        "grade": 3
+      },
+      {
+        "kanji": "暑",
+        "reading": "あつい",
+        "grade": 3
+      },
+      {
+        "kanji": "助",
+        "reading": "たすける",
+        "grade": 3
+      },
+      {
+        "kanji": "昭",
+        "reading": "しょう",
+        "grade": 3
+      },
+      {
+        "kanji": "消",
+        "reading": "きえる",
+        "grade": 3
+      },
+      {
+        "kanji": "商",
+        "reading": "あきなう",
+        "grade": 3
+      },
+      {
+        "kanji": "章",
+        "reading": "しょう",
+        "grade": 3
+      },
+      {
+        "kanji": "勝",
+        "reading": "かつ",
+        "grade": 3
+      },
+      {
+        "kanji": "乗",
+        "reading": "のる",
+        "grade": 3
+      },
+      {
+        "kanji": "植",
+        "reading": "うえる",
+        "grade": 3
+      },
+      {
+        "kanji": "申",
+        "reading": "もうす",
+        "grade": 3
+      },
+      {
+        "kanji": "身",
+        "reading": "み",
+        "grade": 3
+      },
+      {
+        "kanji": "神",
+        "reading": "かみ",
+        "grade": 3
+      },
+      {
+        "kanji": "真",
+        "reading": "ま",
+        "grade": 3
+      },
+      {
+        "kanji": "深",
+        "reading": "ふかい",
+        "grade": 3
+      },
+      {
+        "kanji": "進",
+        "reading": "すすむ",
+        "grade": 3
+      },
+      {
+        "kanji": "世",
+        "reading": "よ",
+        "grade": 3
+      },
+      {
+        "kanji": "整",
+        "reading": "ととのえる",
+        "grade": 3
+      },
+      {
+        "kanji": "昔",
+        "reading": "むかし",
+        "grade": 3
+      },
+      {
+        "kanji": "全",
+        "reading": "まったく",
+        "grade": 3
+      },
+      {
+        "kanji": "相",
+        "reading": "あい",
+        "grade": 3
+      },
+      {
+        "kanji": "送",
+        "reading": "おくる",
+        "grade": 3
+      },
+      {
+        "kanji": "想",
+        "reading": "そう",
+        "grade": 3
+      },
+      {
+        "kanji": "息",
+        "reading": "いき",
+        "grade": 3
+      },
+      {
+        "kanji": "速",
+        "reading": "はやい",
+        "grade": 3
+      },
+      {
+        "kanji": "族",
+        "reading": "やから",
+        "grade": 3
+      },
+      {
+        "kanji": "他",
+        "reading": "ほか",
+        "grade": 3
+      },
+      {
+        "kanji": "打",
+        "reading": "うつ",
+        "grade": 3
+      },
+      {
+        "kanji": "対",
+        "reading": "たい",
+        "grade": 3
+      },
+      {
+        "kanji": "待",
+        "reading": "まつ",
+        "grade": 3
+      },
+      {
+        "kanji": "代",
+        "reading": "かわる",
+        "grade": 3
+      },
+      {
+        "kanji": "第",
+        "reading": "だい",
+        "grade": 3
+      },
+      {
+        "kanji": "題",
+        "reading": "だい",
+        "grade": 3
+      },
+      {
+        "kanji": "炭",
+        "reading": "すみ",
+        "grade": 3
+      },
+      {
+        "kanji": "短",
+        "reading": "みじかい",
+        "grade": 3
+      },
+      {
+        "kanji": "談",
+        "reading": "だん",
+        "grade": 3
+      },
+      {
+        "kanji": "着",
+        "reading": "きる",
+        "grade": 3
+      },
+      {
+        "kanji": "注",
+        "reading": "そそぐ",
+        "grade": 3
+      },
+      {
+        "kanji": "柱",
+        "reading": "はしら",
+        "grade": 3
+      },
+      {
+        "kanji": "丁",
+        "reading": "ちょう",
+        "grade": 3
+      },
+      {
+        "kanji": "帳",
+        "reading": "ちょう",
+        "grade": 3
+      },
+      {
+        "kanji": "調",
+        "reading": "しらべる",
+        "grade": 3
+      },
+      {
+        "kanji": "追",
+        "reading": "おう",
+        "grade": 3
+      },
+      {
+        "kanji": "定",
+        "reading": "さだめる",
+        "grade": 3
+      },
+      {
+        "kanji": "庭",
+        "reading": "にわ",
+        "grade": 3
+      },
+      {
+        "kanji": "笛",
+        "reading": "ふえ",
+        "grade": 3
+      },
+      {
+        "kanji": "鉄",
+        "reading": "てつ",
+        "grade": 3
+      },
+      {
+        "kanji": "転",
+        "reading": "ころがる",
+        "grade": 3
+      },
+      {
+        "kanji": "都",
+        "reading": "みやこ",
+        "grade": 3
+      },
+      {
+        "kanji": "度",
+        "reading": "たび",
+        "grade": 3
+      },
+      {
+        "kanji": "投",
+        "reading": "なげる",
+        "grade": 3
+      },
+      {
+        "kanji": "豆",
+        "reading": "まめ",
+        "grade": 3
+      },
+      {
+        "kanji": "島",
+        "reading": "しま",
+        "grade": 3
+      },
+      {
+        "kanji": "湯",
+        "reading": "ゆ",
+        "grade": 3
+      },
+      {
+        "kanji": "登",
+        "reading": "のぼる",
+        "grade": 3
+      },
+      {
+        "kanji": "等",
+        "reading": "ひとしい",
+        "grade": 3
+      },
+      {
+        "kanji": "動",
+        "reading": "うごく",
+        "grade": 3
+      },
+      {
+        "kanji": "童",
+        "reading": "わらべ",
+        "grade": 3
+      },
+      {
+        "kanji": "農",
+        "reading": "のう",
+        "grade": 3
+      },
+      {
+        "kanji": "波",
+        "reading": "なみ",
+        "grade": 3
+      },
+      {
+        "kanji": "配",
+        "reading": "くばる",
+        "grade": 3
+      },
+      {
+        "kanji": "倍",
+        "reading": "ばい",
+        "grade": 3
+      },
+      {
+        "kanji": "箱",
+        "reading": "はこ",
+        "grade": 3
+      },
+      {
+        "kanji": "畑",
+        "reading": "はた",
+        "grade": 3
+      },
+      {
+        "kanji": "発",
+        "reading": "はつ",
+        "grade": 3
+      },
+      {
+        "kanji": "反",
+        "reading": "そる",
+        "grade": 3
+      },
+      {
+        "kanji": "坂",
+        "reading": "さか",
+        "grade": 3
+      },
+      {
+        "kanji": "板",
+        "reading": "いた",
+        "grade": 3
+      },
+      {
+        "kanji": "皮",
+        "reading": "かわ",
+        "grade": 3
+      },
+      {
+        "kanji": "悲",
+        "reading": "かなしい",
+        "grade": 3
+      },
+      {
+        "kanji": "美",
+        "reading": "うつくしい",
+        "grade": 3
+      },
+      {
+        "kanji": "鼻",
+        "reading": "はな",
+        "grade": 3
+      },
+      {
+        "kanji": "筆",
+        "reading": "ふで",
+        "grade": 3
+      },
+      {
+        "kanji": "氷",
+        "reading": "こおり",
+        "grade": 3
+      },
+      {
+        "kanji": "表",
+        "reading": "おもて",
+        "grade": 3
+      },
+      {
+        "kanji": "秒",
+        "reading": "びょう",
+        "grade": 3
+      },
+      {
+        "kanji": "病",
+        "reading": "やむ",
+        "grade": 3
+      },
+      {
+        "kanji": "品",
+        "reading": "しな",
+        "grade": 3
+      },
+      {
+        "kanji": "負",
+        "reading": "まける",
+        "grade": 3
+      },
+      {
+        "kanji": "部",
+        "reading": "ぶ",
+        "grade": 3
+      },
+      {
+        "kanji": "服",
+        "reading": "ふく",
+        "grade": 3
+      },
+      {
+        "kanji": "福",
+        "reading": "ふく",
+        "grade": 3
+      },
+      {
+        "kanji": "物",
+        "reading": "もの",
+        "grade": 3
+      },
+      {
+        "kanji": "平",
+        "reading": "たいら",
+        "grade": 3
+      },
+      {
+        "kanji": "返",
+        "reading": "かえす",
+        "grade": 3
+      },
+      {
+        "kanji": "勉",
+        "reading": "べん",
+        "grade": 3
+      },
+      {
+        "kanji": "放",
+        "reading": "はなす",
+        "grade": 3
+      },
+      {
+        "kanji": "味",
+        "reading": "あじ",
+        "grade": 3
+      },
+      {
+        "kanji": "命",
+        "reading": "いのち",
+        "grade": 3
+      },
+      {
+        "kanji": "面",
+        "reading": "おも",
+        "grade": 3
+      },
+      {
+        "kanji": "問",
+        "reading": "とう",
+        "grade": 3
+      },
+      {
+        "kanji": "役",
+        "reading": "やく",
+        "grade": 3
+      },
+      {
+        "kanji": "薬",
+        "reading": "くすり",
+        "grade": 3
+      },
+      {
+        "kanji": "由",
+        "reading": "よし",
+        "grade": 3
+      },
+      {
+        "kanji": "油",
+        "reading": "あぶら",
+        "grade": 3
+      },
+      {
+        "kanji": "有",
+        "reading": "ある",
+        "grade": 3
+      },
+      {
+        "kanji": "遊",
+        "reading": "あそぶ",
+        "grade": 3
+      },
+      {
+        "kanji": "予",
+        "reading": "よ",
+        "grade": 3
+      },
+      {
+        "kanji": "羊",
+        "reading": "ひつじ",
+        "grade": 3
+      },
+      {
+        "kanji": "洋",
+        "reading": "よう",
+        "grade": 3
+      },
+      {
+        "kanji": "葉",
+        "reading": "は",
+        "grade": 3
+      },
+      {
+        "kanji": "陽",
+        "reading": "よう",
+        "grade": 3
+      },
+      {
+        "kanji": "様",
+        "reading": "さま",
+        "grade": 3
+      },
+      {
+        "kanji": "落",
+        "reading": "おちる",
+        "grade": 3
+      },
+      {
+        "kanji": "流",
+        "reading": "ながれる",
+        "grade": 3
+      },
+      {
+        "kanji": "旅",
+        "reading": "たび",
+        "grade": 3
+      },
+      {
+        "kanji": "両",
+        "reading": "りょう",
+        "grade": 3
+      },
+      {
+        "kanji": "緑",
+        "reading": "みどり",
+        "grade": 3
+      },
+      {
+        "kanji": "礼",
+        "reading": "れい",
+        "grade": 3
+      },
+      {
+        "kanji": "列",
+        "reading": "れつ",
+        "grade": 3
+      },
+      {
+        "kanji": "練",
+        "reading": "ねる",
+        "grade": 3
+      },
+      {
+        "kanji": "路",
+        "reading": "じ",
+        "grade": 3
+      },
+      {
+        "kanji": "和",
+        "reading": "やわらぐ",
+        "grade": 3
+      }
+    ],
+    "4": [
+      {
+        "kanji": "愛",
+        "reading": "あい",
+        "grade": 4
+      },
+      {
+        "kanji": "案",
+        "reading": "あん",
+        "grade": 4
+      },
+      {
+        "kanji": "以",
+        "reading": "い",
+        "grade": 4
+      },
+      {
+        "kanji": "衣",
+        "reading": "ころも",
+        "grade": 4
+      },
+      {
+        "kanji": "位",
+        "reading": "くらい",
+        "grade": 4
+      },
+      {
+        "kanji": "茨",
+        "reading": "いばら",
+        "grade": 4
+      },
+      {
+        "kanji": "印",
+        "reading": "しるし",
+        "grade": 4
+      },
+      {
+        "kanji": "英",
+        "reading": "えい",
+        "grade": 4
+      },
+      {
+        "kanji": "栄",
+        "reading": "さかえる",
+        "grade": 4
+      },
+      {
+        "kanji": "媛",
+        "reading": "えん",
+        "grade": 4
+      },
+      {
+        "kanji": "塩",
+        "reading": "しお",
+        "grade": 4
+      },
+      {
+        "kanji": "岡",
+        "reading": "おか",
+        "grade": 4
+      },
+      {
+        "kanji": "億",
+        "reading": "おく",
+        "grade": 4
+      },
+      {
+        "kanji": "加",
+        "reading": "くわえる",
+        "grade": 4
+      },
+      {
+        "kanji": "果",
+        "reading": "はたす",
+        "grade": 4
+      },
+      {
+        "kanji": "貨",
+        "reading": "か",
+        "grade": 4
+      },
+      {
+        "kanji": "課",
+        "reading": "か",
+        "grade": 4
+      },
+      {
+        "kanji": "芽",
+        "reading": "め",
+        "grade": 4
+      },
+      {
+        "kanji": "賀",
+        "reading": "が",
+        "grade": 4
+      },
+      {
+        "kanji": "改",
+        "reading": "あらためる",
+        "grade": 4
+      },
+      {
+        "kanji": "械",
+        "reading": "かい",
+        "grade": 4
+      },
+      {
+        "kanji": "害",
+        "reading": "がい",
+        "grade": 4
+      },
+      {
+        "kanji": "街",
+        "reading": "まち",
+        "grade": 4
+      },
+      {
+        "kanji": "各",
+        "reading": "おのおの",
+        "grade": 4
+      },
+      {
+        "kanji": "覚",
+        "reading": "おぼえる",
+        "grade": 4
+      },
+      {
+        "kanji": "潟",
+        "reading": "かた",
+        "grade": 4
+      },
+      {
+        "kanji": "完",
+        "reading": "かん",
+        "grade": 4
+      },
+      {
+        "kanji": "官",
+        "reading": "かん",
+        "grade": 4
+      },
+      {
+        "kanji": "管",
+        "reading": "くだ",
+        "grade": 4
+      },
+      {
+        "kanji": "関",
+        "reading": "せき",
+        "grade": 4
+      },
+      {
+        "kanji": "観",
+        "reading": "かん",
+        "grade": 4
+      },
+      {
+        "kanji": "願",
+        "reading": "ねがう",
+        "grade": 4
+      },
+      {
+        "kanji": "岐",
+        "reading": "き",
+        "grade": 4
+      },
+      {
+        "kanji": "希",
+        "reading": "き",
+        "grade": 4
+      },
+      {
+        "kanji": "季",
+        "reading": "き",
+        "grade": 4
+      },
+      {
+        "kanji": "旗",
+        "reading": "はた",
+        "grade": 4
+      },
+      {
+        "kanji": "器",
+        "reading": "うつわ",
+        "grade": 4
+      },
+      {
+        "kanji": "機",
+        "reading": "はた",
+        "grade": 4
+      },
+      {
+        "kanji": "議",
+        "reading": "ぎ",
+        "grade": 4
+      },
+      {
+        "kanji": "求",
+        "reading": "もとめる",
+        "grade": 4
+      },
+      {
+        "kanji": "泣",
+        "reading": "なく",
+        "grade": 4
+      },
+      {
+        "kanji": "給",
+        "reading": "きゅう",
+        "grade": 4
+      },
+      {
+        "kanji": "挙",
+        "reading": "あげる",
+        "grade": 4
+      },
+      {
+        "kanji": "漁",
+        "reading": "ぎょ",
+        "grade": 4
+      },
+      {
+        "kanji": "共",
+        "reading": "とも",
+        "grade": 4
+      },
+      {
+        "kanji": "協",
+        "reading": "きょう",
+        "grade": 4
+      },
+      {
+        "kanji": "鏡",
+        "reading": "かがみ",
+        "grade": 4
+      },
+      {
+        "kanji": "競",
+        "reading": "きそう",
+        "grade": 4
+      },
+      {
+        "kanji": "極",
+        "reading": "きわめる",
+        "grade": 4
+      },
+      {
+        "kanji": "熊",
+        "reading": "くま",
+        "grade": 4
+      },
+      {
+        "kanji": "訓",
+        "reading": "くん",
+        "grade": 4
+      },
+      {
+        "kanji": "軍",
+        "reading": "ぐん",
+        "grade": 4
+      },
+      {
+        "kanji": "郡",
+        "reading": "ぐん",
+        "grade": 4
+      },
+      {
+        "kanji": "群",
+        "reading": "むれる",
+        "grade": 4
+      },
+      {
+        "kanji": "径",
+        "reading": "けい",
+        "grade": 4
+      },
+      {
+        "kanji": "景",
+        "reading": "けい",
+        "grade": 4
+      },
+      {
+        "kanji": "芸",
+        "reading": "げい",
+        "grade": 4
+      },
+      {
+        "kanji": "欠",
+        "reading": "かける",
+        "grade": 4
+      },
+      {
+        "kanji": "結",
+        "reading": "むすぶ",
+        "grade": 4
+      },
+      {
+        "kanji": "建",
+        "reading": "たてる",
+        "grade": 4
+      },
+      {
+        "kanji": "健",
+        "reading": "すこやか",
+        "grade": 4
+      },
+      {
+        "kanji": "験",
+        "reading": "けん",
+        "grade": 4
+      },
+      {
+        "kanji": "固",
+        "reading": "かためる",
+        "grade": 4
+      },
+      {
+        "kanji": "功",
+        "reading": "こう",
+        "grade": 4
+      },
+      {
+        "kanji": "好",
+        "reading": "このむ",
+        "grade": 4
+      },
+      {
+        "kanji": "香",
+        "reading": "か",
+        "grade": 4
+      },
+      {
+        "kanji": "候",
+        "reading": "そうろう",
+        "grade": 4
+      },
+      {
+        "kanji": "康",
+        "reading": "こう",
+        "grade": 4
+      },
+      {
+        "kanji": "佐",
+        "reading": "さ",
+        "grade": 4
+      },
+      {
+        "kanji": "差",
+        "reading": "さす",
+        "grade": 4
+      },
+      {
+        "kanji": "菜",
+        "reading": "な",
+        "grade": 4
+      },
+      {
+        "kanji": "最",
+        "reading": "もっとも",
+        "grade": 4
+      },
+      {
+        "kanji": "埼",
+        "reading": "さい",
+        "grade": 4
+      },
+      {
+        "kanji": "材",
+        "reading": "ざい",
+        "grade": 4
+      },
+      {
+        "kanji": "崎",
+        "reading": "さき",
+        "grade": 4
+      },
+      {
+        "kanji": "昨",
+        "reading": "さく",
+        "grade": 4
+      },
+      {
+        "kanji": "札",
+        "reading": "ふだ",
+        "grade": 4
+      },
+      {
+        "kanji": "刷",
+        "reading": "する",
+        "grade": 4
+      },
+      {
+        "kanji": "察",
+        "reading": "さつ",
+        "grade": 4
+      },
+      {
+        "kanji": "参",
+        "reading": "まいる",
+        "grade": 4
+      },
+      {
+        "kanji": "産",
+        "reading": "うむ",
+        "grade": 4
+      },
+      {
+        "kanji": "散",
+        "reading": "ちる",
+        "grade": 4
+      },
+      {
+        "kanji": "残",
+        "reading": "のこる",
+        "grade": 4
+      },
+      {
+        "kanji": "氏",
+        "reading": "うじ",
+        "grade": 4
+      },
+      {
+        "kanji": "司",
+        "reading": "し",
+        "grade": 4
+      },
+      {
+        "kanji": "試",
+        "reading": "こころみる",
+        "grade": 4
+      },
+      {
+        "kanji": "児",
+        "reading": "じ",
+        "grade": 4
+      },
+      {
+        "kanji": "治",
+        "reading": "おさめる",
+        "grade": 4
+      },
+      {
+        "kanji": "滋",
+        "reading": "じ",
+        "grade": 4
+      },
+      {
+        "kanji": "辞",
+        "reading": "やめる",
+        "grade": 4
+      },
+      {
+        "kanji": "鹿",
+        "reading": "しか",
+        "grade": 4
+      },
+      {
+        "kanji": "失",
+        "reading": "うしなう",
+        "grade": 4
+      },
+      {
+        "kanji": "借",
+        "reading": "かりる",
+        "grade": 4
+      },
+      {
+        "kanji": "種",
+        "reading": "たね",
+        "grade": 4
+      },
+      {
+        "kanji": "周",
+        "reading": "まわり",
+        "grade": 4
+      },
+      {
+        "kanji": "祝",
+        "reading": "いわう",
+        "grade": 4
+      },
+      {
+        "kanji": "順",
+        "reading": "じゅん",
+        "grade": 4
+      },
+      {
+        "kanji": "初",
+        "reading": "はじめ",
+        "grade": 4
+      },
+      {
+        "kanji": "松",
+        "reading": "まつ",
+        "grade": 4
+      },
+      {
+        "kanji": "笑",
+        "reading": "わらう",
+        "grade": 4
+      },
+      {
+        "kanji": "唱",
+        "reading": "となえる",
+        "grade": 4
+      },
+      {
+        "kanji": "焼",
+        "reading": "やく",
+        "grade": 4
+      },
+      {
+        "kanji": "照",
+        "reading": "てる",
+        "grade": 4
+      },
+      {
+        "kanji": "城",
+        "reading": "しろ",
+        "grade": 4
+      },
+      {
+        "kanji": "縄",
+        "reading": "なわ",
+        "grade": 4
+      },
+      {
+        "kanji": "臣",
+        "reading": "しん",
+        "grade": 4
+      },
+      {
+        "kanji": "信",
+        "reading": "しん",
+        "grade": 4
+      },
+      {
+        "kanji": "井",
+        "reading": "い",
+        "grade": 4
+      },
+      {
+        "kanji": "成",
+        "reading": "なる",
+        "grade": 4
+      },
+      {
+        "kanji": "省",
+        "reading": "かえりみる",
+        "grade": 4
+      },
+      {
+        "kanji": "清",
+        "reading": "きよい",
+        "grade": 4
+      },
+      {
+        "kanji": "静",
+        "reading": "しず",
+        "grade": 4
+      },
+      {
+        "kanji": "席",
+        "reading": "せき",
+        "grade": 4
+      },
+      {
+        "kanji": "積",
+        "reading": "つむ",
+        "grade": 4
+      },
+      {
+        "kanji": "折",
+        "reading": "おる",
+        "grade": 4
+      },
+      {
+        "kanji": "節",
+        "reading": "ふし",
+        "grade": 4
+      },
+      {
+        "kanji": "説",
+        "reading": "とく",
+        "grade": 4
+      },
+      {
+        "kanji": "浅",
+        "reading": "あさい",
+        "grade": 4
+      },
+      {
+        "kanji": "戦",
+        "reading": "いくさ",
+        "grade": 4
+      },
+      {
+        "kanji": "選",
+        "reading": "えらぶ",
+        "grade": 4
+      },
+      {
+        "kanji": "然",
+        "reading": "ぜん",
+        "grade": 4
+      },
+      {
+        "kanji": "争",
+        "reading": "あらそう",
+        "grade": 4
+      },
+      {
+        "kanji": "倉",
+        "reading": "くら",
+        "grade": 4
+      },
+      {
+        "kanji": "巣",
+        "reading": "す",
+        "grade": 4
+      },
+      {
+        "kanji": "束",
+        "reading": "たば",
+        "grade": 4
+      },
+      {
+        "kanji": "側",
+        "reading": "がわ",
+        "grade": 4
+      },
+      {
+        "kanji": "続",
+        "reading": "つづく",
+        "grade": 4
+      },
+      {
+        "kanji": "卒",
+        "reading": "そつ",
+        "grade": 4
+      },
+      {
+        "kanji": "孫",
+        "reading": "まご",
+        "grade": 4
+      },
+      {
+        "kanji": "帯",
+        "reading": "おびる",
+        "grade": 4
+      },
+      {
+        "kanji": "隊",
+        "reading": "たい",
+        "grade": 4
+      },
+      {
+        "kanji": "達",
+        "reading": "たつ",
+        "grade": 4
+      },
+      {
+        "kanji": "単",
+        "reading": "たん",
+        "grade": 4
+      },
+      {
+        "kanji": "置",
+        "reading": "おく",
+        "grade": 4
+      },
+      {
+        "kanji": "仲",
+        "reading": "なか",
+        "grade": 4
+      },
+      {
+        "kanji": "沖",
+        "reading": "おき",
+        "grade": 4
+      },
+      {
+        "kanji": "兆",
+        "reading": "きざす",
+        "grade": 4
+      },
+      {
+        "kanji": "低",
+        "reading": "ひくい",
+        "grade": 4
+      },
+      {
+        "kanji": "底",
+        "reading": "そこ",
+        "grade": 4
+      },
+      {
+        "kanji": "的",
+        "reading": "まと",
+        "grade": 4
+      },
+      {
+        "kanji": "典",
+        "reading": "てん",
+        "grade": 4
+      },
+      {
+        "kanji": "伝",
+        "reading": "つたわる",
+        "grade": 4
+      },
+      {
+        "kanji": "徒",
+        "reading": "と",
+        "grade": 4
+      },
+      {
+        "kanji": "努",
+        "reading": "つとめる",
+        "grade": 4
+      },
+      {
+        "kanji": "灯",
+        "reading": "ひ",
+        "grade": 4
+      },
+      {
+        "kanji": "働",
+        "reading": "はたらく",
+        "grade": 4
+      },
+      {
+        "kanji": "特",
+        "reading": "とく",
+        "grade": 4
+      },
+      {
+        "kanji": "徳",
+        "reading": "とく",
+        "grade": 4
+      },
+      {
+        "kanji": "栃",
+        "reading": "とち",
+        "grade": 4
+      },
+      {
+        "kanji": "奈",
+        "reading": "な",
+        "grade": 4
+      },
+      {
+        "kanji": "梨",
+        "reading": "なし",
+        "grade": 4
+      },
+      {
+        "kanji": "熱",
+        "reading": "あつい",
+        "grade": 4
+      },
+      {
+        "kanji": "念",
+        "reading": "ねん",
+        "grade": 4
+      },
+      {
+        "kanji": "敗",
+        "reading": "やぶれる",
+        "grade": 4
+      },
+      {
+        "kanji": "梅",
+        "reading": "うめ",
+        "grade": 4
+      },
+      {
+        "kanji": "博",
+        "reading": "はく",
+        "grade": 4
+      },
+      {
+        "kanji": "阪",
+        "reading": "はん",
+        "grade": 4
+      },
+      {
+        "kanji": "飯",
+        "reading": "めし",
+        "grade": 4
+      },
+      {
+        "kanji": "飛",
+        "reading": "とぶ",
+        "grade": 4
+      },
+      {
+        "kanji": "必",
+        "reading": "かならず",
+        "grade": 4
+      },
+      {
+        "kanji": "票",
+        "reading": "ひょう",
+        "grade": 4
+      },
+      {
+        "kanji": "標",
+        "reading": "しるし",
+        "grade": 4
+      },
+      {
+        "kanji": "不",
+        "reading": "ふ",
+        "grade": 4
+      },
+      {
+        "kanji": "夫",
+        "reading": "おっと",
+        "grade": 4
+      },
+      {
+        "kanji": "付",
+        "reading": "つける",
+        "grade": 4
+      },
+      {
+        "kanji": "府",
+        "reading": "ふ",
+        "grade": 4
+      },
+      {
+        "kanji": "阜",
+        "reading": "ふ",
+        "grade": 4
+      },
+      {
+        "kanji": "富",
+        "reading": "とむ",
+        "grade": 4
+      },
+      {
+        "kanji": "副",
+        "reading": "ふく",
+        "grade": 4
+      },
+      {
+        "kanji": "兵",
+        "reading": "へい",
+        "grade": 4
+      },
+      {
+        "kanji": "別",
+        "reading": "わかれる",
+        "grade": 4
+      },
+      {
+        "kanji": "辺",
+        "reading": "あたり",
+        "grade": 4
+      },
+      {
+        "kanji": "変",
+        "reading": "かわる",
+        "grade": 4
+      },
+      {
+        "kanji": "便",
+        "reading": "たより",
+        "grade": 4
+      },
+      {
+        "kanji": "包",
+        "reading": "つつむ",
+        "grade": 4
+      },
+      {
+        "kanji": "法",
+        "reading": "ほう",
+        "grade": 4
+      },
+      {
+        "kanji": "望",
+        "reading": "のぞむ",
+        "grade": 4
+      },
+      {
+        "kanji": "牧",
+        "reading": "まき",
+        "grade": 4
+      },
+      {
+        "kanji": "末",
+        "reading": "すえ",
+        "grade": 4
+      },
+      {
+        "kanji": "満",
+        "reading": "みちる",
+        "grade": 4
+      },
+      {
+        "kanji": "未",
+        "reading": "み",
+        "grade": 4
+      },
+      {
+        "kanji": "民",
+        "reading": "たみ",
+        "grade": 4
+      },
+      {
+        "kanji": "無",
+        "reading": "ない",
+        "grade": 4
+      },
+      {
+        "kanji": "約",
+        "reading": "やく",
+        "grade": 4
+      },
+      {
+        "kanji": "勇",
+        "reading": "いさむ",
+        "grade": 4
+      },
+      {
+        "kanji": "要",
+        "reading": "かなめ",
+        "grade": 4
+      },
+      {
+        "kanji": "養",
+        "reading": "やしなう",
+        "grade": 4
+      },
+      {
+        "kanji": "浴",
+        "reading": "あびる",
+        "grade": 4
+      },
+      {
+        "kanji": "利",
+        "reading": "きく",
+        "grade": 4
+      },
+      {
+        "kanji": "陸",
+        "reading": "りく",
+        "grade": 4
+      },
+      {
+        "kanji": "良",
+        "reading": "よい",
+        "grade": 4
+      },
+      {
+        "kanji": "料",
+        "reading": "りょう",
+        "grade": 4
+      },
+      {
+        "kanji": "量",
+        "reading": "はかる",
+        "grade": 4
+      },
+      {
+        "kanji": "輪",
+        "reading": "わ",
+        "grade": 4
+      },
+      {
+        "kanji": "類",
+        "reading": "たぐい",
+        "grade": 4
+      },
+      {
+        "kanji": "令",
+        "reading": "れい",
+        "grade": 4
+      },
+      {
+        "kanji": "冷",
+        "reading": "つめたい",
+        "grade": 4
+      },
+      {
+        "kanji": "例",
+        "reading": "たとえる",
+        "grade": 4
+      },
+      {
+        "kanji": "連",
+        "reading": "つらなる",
+        "grade": 4
+      },
+      {
+        "kanji": "老",
+        "reading": "おいる",
+        "grade": 4
+      },
+      {
+        "kanji": "労",
+        "reading": "ろう",
+        "grade": 4
+      },
+      {
+        "kanji": "録",
+        "reading": "ろく",
+        "grade": 4
+      }
+    ],
+    "5": [
+      {
+        "kanji": "圧",
+        "reading": "あつ",
+        "grade": 5
+      },
+      {
+        "kanji": "囲",
+        "reading": "かこむ",
+        "grade": 5
+      },
+      {
+        "kanji": "移",
+        "reading": "うつる",
+        "grade": 5
+      },
+      {
+        "kanji": "因",
+        "reading": "よる",
+        "grade": 5
+      },
+      {
+        "kanji": "永",
+        "reading": "ながい",
+        "grade": 5
+      },
+      {
+        "kanji": "営",
+        "reading": "いとなむ",
+        "grade": 5
+      },
+      {
+        "kanji": "衛",
+        "reading": "えい",
+        "grade": 5
+      },
+      {
+        "kanji": "易",
+        "reading": "やさしい",
+        "grade": 5
+      },
+      {
+        "kanji": "益",
+        "reading": "えき",
+        "grade": 5
+      },
+      {
+        "kanji": "液",
+        "reading": "えき",
+        "grade": 5
+      },
+      {
+        "kanji": "演",
+        "reading": "えん",
+        "grade": 5
+      },
+      {
+        "kanji": "応",
+        "reading": "こたえる",
+        "grade": 5
+      },
+      {
+        "kanji": "往",
+        "reading": "おう",
+        "grade": 5
+      },
+      {
+        "kanji": "桜",
+        "reading": "さくら",
+        "grade": 5
+      },
+      {
+        "kanji": "可",
+        "reading": "か",
+        "grade": 5
+      },
+      {
+        "kanji": "仮",
+        "reading": "かり",
+        "grade": 5
+      },
+      {
+        "kanji": "価",
+        "reading": "あたい",
+        "grade": 5
+      },
+      {
+        "kanji": "河",
+        "reading": "かわ",
+        "grade": 5
+      },
+      {
+        "kanji": "過",
+        "reading": "すぎる",
+        "grade": 5
+      },
+      {
+        "kanji": "快",
+        "reading": "こころよい",
+        "grade": 5
+      },
+      {
+        "kanji": "解",
+        "reading": "とく",
+        "grade": 5
+      },
+      {
+        "kanji": "格",
+        "reading": "かく",
+        "grade": 5
+      },
+      {
+        "kanji": "確",
+        "reading": "たしか",
+        "grade": 5
+      },
+      {
+        "kanji": "額",
+        "reading": "ひたい",
+        "grade": 5
+      },
+      {
+        "kanji": "刊",
+        "reading": "かん",
+        "grade": 5
+      },
+      {
+        "kanji": "幹",
+        "reading": "みき",
+        "grade": 5
+      },
+      {
+        "kanji": "慣",
+        "reading": "なれる",
+        "grade": 5
+      },
+      {
+        "kanji": "眼",
+        "reading": "まなこ",
+        "grade": 5
+      },
+      {
+        "kanji": "紀",
+        "reading": "き",
+        "grade": 5
+      },
+      {
+        "kanji": "基",
+        "reading": "もと",
+        "grade": 5
+      },
+      {
+        "kanji": "寄",
+        "reading": "よる",
+        "grade": 5
+      },
+      {
+        "kanji": "規",
+        "reading": "き",
+        "grade": 5
+      },
+      {
+        "kanji": "喜",
+        "reading": "よろこぶ",
+        "grade": 5
+      },
+      {
+        "kanji": "技",
+        "reading": "わざ",
+        "grade": 5
+      },
+      {
+        "kanji": "義",
+        "reading": "ぎ",
+        "grade": 5
+      },
+      {
+        "kanji": "逆",
+        "reading": "さか",
+        "grade": 5
+      },
+      {
+        "kanji": "久",
+        "reading": "ひさしい",
+        "grade": 5
+      },
+      {
+        "kanji": "旧",
+        "reading": "きゅう",
+        "grade": 5
+      },
+      {
+        "kanji": "救",
+        "reading": "すくう",
+        "grade": 5
+      },
+      {
+        "kanji": "居",
+        "reading": "いる",
+        "grade": 5
+      },
+      {
+        "kanji": "許",
+        "reading": "ゆるす",
+        "grade": 5
+      },
+      {
+        "kanji": "境",
+        "reading": "さかい",
+        "grade": 5
+      },
+      {
+        "kanji": "均",
+        "reading": "きん",
+        "grade": 5
+      },
+      {
+        "kanji": "禁",
+        "reading": "きん",
+        "grade": 5
+      },
+      {
+        "kanji": "句",
+        "reading": "く",
+        "grade": 5
+      },
+      {
+        "kanji": "型",
+        "reading": "かた",
+        "grade": 5
+      },
+      {
+        "kanji": "経",
+        "reading": "へる",
+        "grade": 5
+      },
+      {
+        "kanji": "潔",
+        "reading": "いさぎよい",
+        "grade": 5
+      },
+      {
+        "kanji": "件",
+        "reading": "けん",
+        "grade": 5
+      },
+      {
+        "kanji": "険",
+        "reading": "けわしい",
+        "grade": 5
+      },
+      {
+        "kanji": "検",
+        "reading": "けん",
+        "grade": 5
+      },
+      {
+        "kanji": "限",
+        "reading": "かぎる",
+        "grade": 5
+      },
+      {
+        "kanji": "現",
+        "reading": "あらわれる",
+        "grade": 5
+      },
+      {
+        "kanji": "減",
+        "reading": "へる",
+        "grade": 5
+      },
+      {
+        "kanji": "故",
+        "reading": "ゆえ",
+        "grade": 5
+      },
+      {
+        "kanji": "個",
+        "reading": "こ",
+        "grade": 5
+      },
+      {
+        "kanji": "護",
+        "reading": "ご",
+        "grade": 5
+      },
+      {
+        "kanji": "効",
+        "reading": "きく",
+        "grade": 5
+      },
+      {
+        "kanji": "厚",
+        "reading": "あつい",
+        "grade": 5
+      },
+      {
+        "kanji": "耕",
+        "reading": "たがやす",
+        "grade": 5
+      },
+      {
+        "kanji": "航",
+        "reading": "こう",
+        "grade": 5
+      },
+      {
+        "kanji": "鉱",
+        "reading": "こう",
+        "grade": 5
+      },
+      {
+        "kanji": "構",
+        "reading": "かまえる",
+        "grade": 5
+      },
+      {
+        "kanji": "興",
+        "reading": "おこる",
+        "grade": 5
+      },
+      {
+        "kanji": "講",
+        "reading": "こう",
+        "grade": 5
+      },
+      {
+        "kanji": "告",
+        "reading": "つげる",
+        "grade": 5
+      },
+      {
+        "kanji": "混",
+        "reading": "まじる",
+        "grade": 5
+      },
+      {
+        "kanji": "査",
+        "reading": "さ",
+        "grade": 5
+      },
+      {
+        "kanji": "再",
+        "reading": "ふたたび",
+        "grade": 5
+      },
+      {
+        "kanji": "災",
+        "reading": "わざわい",
+        "grade": 5
+      },
+      {
+        "kanji": "妻",
+        "reading": "つま",
+        "grade": 5
+      },
+      {
+        "kanji": "採",
+        "reading": "とる",
+        "grade": 5
+      },
+      {
+        "kanji": "際",
+        "reading": "きわ",
+        "grade": 5
+      },
+      {
+        "kanji": "在",
+        "reading": "ある",
+        "grade": 5
+      },
+      {
+        "kanji": "財",
+        "reading": "ざい",
+        "grade": 5
+      },
+      {
+        "kanji": "罪",
+        "reading": "つみ",
+        "grade": 5
+      },
+      {
+        "kanji": "殺",
+        "reading": "ころす",
+        "grade": 5
+      },
+      {
+        "kanji": "雑",
+        "reading": "ざつ",
+        "grade": 5
+      },
+      {
+        "kanji": "酸",
+        "reading": "すい",
+        "grade": 5
+      },
+      {
+        "kanji": "賛",
+        "reading": "さん",
+        "grade": 5
+      },
+      {
+        "kanji": "士",
+        "reading": "し",
+        "grade": 5
+      },
+      {
+        "kanji": "支",
+        "reading": "ささえる",
+        "grade": 5
+      },
+      {
+        "kanji": "史",
+        "reading": "し",
+        "grade": 5
+      },
+      {
+        "kanji": "志",
+        "reading": "こころざす",
+        "grade": 5
+      },
+      {
+        "kanji": "枝",
+        "reading": "えだ",
+        "grade": 5
+      },
+      {
+        "kanji": "師",
+        "reading": "し",
+        "grade": 5
+      },
+      {
+        "kanji": "資",
+        "reading": "し",
+        "grade": 5
+      },
+      {
+        "kanji": "飼",
+        "reading": "かう",
+        "grade": 5
+      },
+      {
+        "kanji": "示",
+        "reading": "しめす",
+        "grade": 5
+      },
+      {
+        "kanji": "似",
+        "reading": "にる",
+        "grade": 5
+      },
+      {
+        "kanji": "識",
+        "reading": "しき",
+        "grade": 5
+      },
+      {
+        "kanji": "質",
+        "reading": "しつ",
+        "grade": 5
+      },
+      {
+        "kanji": "舎",
+        "reading": "しゃ",
+        "grade": 5
+      },
+      {
+        "kanji": "謝",
+        "reading": "あやまる",
+        "grade": 5
+      },
+      {
+        "kanji": "授",
+        "reading": "さずける",
+        "grade": 5
+      },
+      {
+        "kanji": "修",
+        "reading": "おさめる",
+        "grade": 5
+      },
+      {
+        "kanji": "述",
+        "reading": "のべる",
+        "grade": 5
+      },
+      {
+        "kanji": "術",
+        "reading": "じゅつ",
+        "grade": 5
+      },
+      {
+        "kanji": "準",
+        "reading": "じゅん",
+        "grade": 5
+      },
+      {
+        "kanji": "序",
+        "reading": "じょ",
+        "grade": 5
+      },
+      {
+        "kanji": "招",
+        "reading": "まねく",
+        "grade": 5
+      },
+      {
+        "kanji": "証",
+        "reading": "しょう",
+        "grade": 5
+      },
+      {
+        "kanji": "象",
+        "reading": "しょう",
+        "grade": 5
+      },
+      {
+        "kanji": "賞",
+        "reading": "しょう",
+        "grade": 5
+      },
+      {
+        "kanji": "条",
+        "reading": "じょう",
+        "grade": 5
+      },
+      {
+        "kanji": "状",
+        "reading": "じょう",
+        "grade": 5
+      },
+      {
+        "kanji": "常",
+        "reading": "つね",
+        "grade": 5
+      },
+      {
+        "kanji": "情",
+        "reading": "なさけ",
+        "grade": 5
+      },
+      {
+        "kanji": "織",
+        "reading": "おる",
+        "grade": 5
+      },
+      {
+        "kanji": "職",
+        "reading": "しょく",
+        "grade": 5
+      },
+      {
+        "kanji": "制",
+        "reading": "せい",
+        "grade": 5
+      },
+      {
+        "kanji": "性",
+        "reading": "せい",
+        "grade": 5
+      },
+      {
+        "kanji": "政",
+        "reading": "まつりごと",
+        "grade": 5
+      },
+      {
+        "kanji": "勢",
+        "reading": "いきおい",
+        "grade": 5
+      },
+      {
+        "kanji": "精",
+        "reading": "せい",
+        "grade": 5
+      },
+      {
+        "kanji": "製",
+        "reading": "せい",
+        "grade": 5
+      },
+      {
+        "kanji": "税",
+        "reading": "ぜい",
+        "grade": 5
+      },
+      {
+        "kanji": "責",
+        "reading": "せめる",
+        "grade": 5
+      },
+      {
+        "kanji": "績",
+        "reading": "せき",
+        "grade": 5
+      },
+      {
+        "kanji": "接",
+        "reading": "つぐ",
+        "grade": 5
+      },
+      {
+        "kanji": "設",
+        "reading": "もうける",
+        "grade": 5
+      },
+      {
+        "kanji": "絶",
+        "reading": "たえる",
+        "grade": 5
+      },
+      {
+        "kanji": "祖",
+        "reading": "そ",
+        "grade": 5
+      },
+      {
+        "kanji": "素",
+        "reading": "そ",
+        "grade": 5
+      },
+      {
+        "kanji": "総",
+        "reading": "そう",
+        "grade": 5
+      },
+      {
+        "kanji": "造",
+        "reading": "つくる",
+        "grade": 5
+      },
+      {
+        "kanji": "像",
+        "reading": "ぞう",
+        "grade": 5
+      },
+      {
+        "kanji": "増",
+        "reading": "ます",
+        "grade": 5
+      },
+      {
+        "kanji": "則",
+        "reading": "そく",
+        "grade": 5
+      },
+      {
+        "kanji": "測",
+        "reading": "はかる",
+        "grade": 5
+      },
+      {
+        "kanji": "属",
+        "reading": "ぞく",
+        "grade": 5
+      },
+      {
+        "kanji": "率",
+        "reading": "ひきいる",
+        "grade": 5
+      },
+      {
+        "kanji": "損",
+        "reading": "そこなう",
+        "grade": 5
+      },
+      {
+        "kanji": "貸",
+        "reading": "かす",
+        "grade": 5
+      },
+      {
+        "kanji": "態",
+        "reading": "たい",
+        "grade": 5
+      },
+      {
+        "kanji": "団",
+        "reading": "だん",
+        "grade": 5
+      },
+      {
+        "kanji": "断",
+        "reading": "たつ",
+        "grade": 5
+      },
+      {
+        "kanji": "築",
+        "reading": "きずく",
+        "grade": 5
+      },
+      {
+        "kanji": "貯",
+        "reading": "ちょ",
+        "grade": 5
+      },
+      {
+        "kanji": "張",
+        "reading": "はる",
+        "grade": 5
+      },
+      {
+        "kanji": "停",
+        "reading": "てい",
+        "grade": 5
+      },
+      {
+        "kanji": "提",
+        "reading": "さげる",
+        "grade": 5
+      },
+      {
+        "kanji": "程",
+        "reading": "ほど",
+        "grade": 5
+      },
+      {
+        "kanji": "適",
+        "reading": "てき",
+        "grade": 5
+      },
+      {
+        "kanji": "統",
+        "reading": "すべる",
+        "grade": 5
+      },
+      {
+        "kanji": "堂",
+        "reading": "どう",
+        "grade": 5
+      },
+      {
+        "kanji": "銅",
+        "reading": "どう",
+        "grade": 5
+      },
+      {
+        "kanji": "導",
+        "reading": "みちびく",
+        "grade": 5
+      },
+      {
+        "kanji": "得",
+        "reading": "える",
+        "grade": 5
+      },
+      {
+        "kanji": "毒",
+        "reading": "どく",
+        "grade": 5
+      },
+      {
+        "kanji": "独",
+        "reading": "ひとり",
+        "grade": 5
+      },
+      {
+        "kanji": "任",
+        "reading": "まかせる",
+        "grade": 5
+      },
+      {
+        "kanji": "燃",
+        "reading": "もえる",
+        "grade": 5
+      },
+      {
+        "kanji": "能",
+        "reading": "のう",
+        "grade": 5
+      },
+      {
+        "kanji": "破",
+        "reading": "やぶる",
+        "grade": 5
+      },
+      {
+        "kanji": "犯",
+        "reading": "おかす",
+        "grade": 5
+      },
+      {
+        "kanji": "判",
+        "reading": "はん",
+        "grade": 5
+      },
+      {
+        "kanji": "版",
+        "reading": "はん",
+        "grade": 5
+      },
+      {
+        "kanji": "比",
+        "reading": "くらべる",
+        "grade": 5
+      },
+      {
+        "kanji": "肥",
+        "reading": "こえる",
+        "grade": 5
+      },
+      {
+        "kanji": "非",
+        "reading": "ひ",
+        "grade": 5
+      },
+      {
+        "kanji": "費",
+        "reading": "ついやす",
+        "grade": 5
+      },
+      {
+        "kanji": "備",
+        "reading": "そなえる",
+        "grade": 5
+      },
+      {
+        "kanji": "評",
+        "reading": "ひょう",
+        "grade": 5
+      },
+      {
+        "kanji": "貧",
+        "reading": "まずしい",
+        "grade": 5
+      },
+      {
+        "kanji": "布",
+        "reading": "ぬの",
+        "grade": 5
+      },
+      {
+        "kanji": "婦",
+        "reading": "ふ",
+        "grade": 5
+      },
+      {
+        "kanji": "武",
+        "reading": "ぶ",
+        "grade": 5
+      },
+      {
+        "kanji": "復",
+        "reading": "ふく",
+        "grade": 5
+      },
+      {
+        "kanji": "複",
+        "reading": "ふく",
+        "grade": 5
+      },
+      {
+        "kanji": "仏",
+        "reading": "ほとけ",
+        "grade": 5
+      },
+      {
+        "kanji": "粉",
+        "reading": "こ",
+        "grade": 5
+      },
+      {
+        "kanji": "編",
+        "reading": "あむ",
+        "grade": 5
+      },
+      {
+        "kanji": "弁",
+        "reading": "べん",
+        "grade": 5
+      },
+      {
+        "kanji": "保",
+        "reading": "たもつ",
+        "grade": 5
+      },
+      {
+        "kanji": "墓",
+        "reading": "はか",
+        "grade": 5
+      },
+      {
+        "kanji": "報",
+        "reading": "むくいる",
+        "grade": 5
+      },
+      {
+        "kanji": "豊",
+        "reading": "ゆたか",
+        "grade": 5
+      },
+      {
+        "kanji": "防",
+        "reading": "ふせぐ",
+        "grade": 5
+      },
+      {
+        "kanji": "貿",
+        "reading": "ぼう",
+        "grade": 5
+      },
+      {
+        "kanji": "暴",
+        "reading": "あばく",
+        "grade": 5
+      },
+      {
+        "kanji": "脈",
+        "reading": "みゃく",
+        "grade": 5
+      },
+      {
+        "kanji": "務",
+        "reading": "つとめる",
+        "grade": 5
+      },
+      {
+        "kanji": "夢",
+        "reading": "ゆめ",
+        "grade": 5
+      },
+      {
+        "kanji": "迷",
+        "reading": "まよう",
+        "grade": 5
+      },
+      {
+        "kanji": "綿",
+        "reading": "わた",
+        "grade": 5
+      },
+      {
+        "kanji": "輸",
+        "reading": "ゆ",
+        "grade": 5
+      },
+      {
+        "kanji": "余",
+        "reading": "あまる",
+        "grade": 5
+      },
+      {
+        "kanji": "容",
+        "reading": "よう",
+        "grade": 5
+      },
+      {
+        "kanji": "略",
+        "reading": "りゃく",
+        "grade": 5
+      },
+      {
+        "kanji": "留",
+        "reading": "とめる",
+        "grade": 5
+      },
+      {
+        "kanji": "領",
+        "reading": "りょう",
+        "grade": 5
+      },
+      {
+        "kanji": "歴",
+        "reading": "れき",
+        "grade": 5
+      }
+    ],
+    "6": [
+      {
+        "kanji": "胃",
+        "reading": "い",
+        "grade": 6
+      },
+      {
+        "kanji": "異",
+        "reading": "こと",
+        "grade": 6
+      },
+      {
+        "kanji": "遺",
+        "reading": "い",
+        "grade": 6
+      },
+      {
+        "kanji": "域",
+        "reading": "いき",
+        "grade": 6
+      },
+      {
+        "kanji": "宇",
+        "reading": "う",
+        "grade": 6
+      },
+      {
+        "kanji": "映",
+        "reading": "うつる",
+        "grade": 6
+      },
+      {
+        "kanji": "延",
+        "reading": "のびる",
+        "grade": 6
+      },
+      {
+        "kanji": "沿",
+        "reading": "そう",
+        "grade": 6
+      },
+      {
+        "kanji": "恩",
+        "reading": "おん",
+        "grade": 6
+      },
+      {
+        "kanji": "我",
+        "reading": "われ",
+        "grade": 6
+      },
+      {
+        "kanji": "灰",
+        "reading": "はい",
+        "grade": 6
+      },
+      {
+        "kanji": "拡",
+        "reading": "かく",
+        "grade": 6
+      },
+      {
+        "kanji": "革",
+        "reading": "かわ",
+        "grade": 6
+      },
+      {
+        "kanji": "閣",
+        "reading": "かく",
+        "grade": 6
+      },
+      {
+        "kanji": "割",
+        "reading": "わる",
+        "grade": 6
+      },
+      {
+        "kanji": "株",
+        "reading": "かぶ",
+        "grade": 6
+      },
+      {
+        "kanji": "干",
+        "reading": "ほす",
+        "grade": 6
+      },
+      {
+        "kanji": "巻",
+        "reading": "まく",
+        "grade": 6
+      },
+      {
+        "kanji": "看",
+        "reading": "かん",
+        "grade": 6
+      },
+      {
+        "kanji": "簡",
+        "reading": "かん",
+        "grade": 6
+      },
+      {
+        "kanji": "危",
+        "reading": "あぶない",
+        "grade": 6
+      },
+      {
+        "kanji": "机",
+        "reading": "つくえ",
+        "grade": 6
+      },
+      {
+        "kanji": "揮",
+        "reading": "き",
+        "grade": 6
+      },
+      {
+        "kanji": "貴",
+        "reading": "たっとい",
+        "grade": 6
+      },
+      {
+        "kanji": "疑",
+        "reading": "うたがう",
+        "grade": 6
+      },
+      {
+        "kanji": "吸",
+        "reading": "すう",
+        "grade": 6
+      },
+      {
+        "kanji": "供",
+        "reading": "そなえる",
+        "grade": 6
+      },
+      {
+        "kanji": "胸",
+        "reading": "むね",
+        "grade": 6
+      },
+      {
+        "kanji": "郷",
+        "reading": "きょう",
+        "grade": 6
+      },
+      {
+        "kanji": "勤",
+        "reading": "つとめる",
+        "grade": 6
+      },
+      {
+        "kanji": "筋",
+        "reading": "すじ",
+        "grade": 6
+      },
+      {
+        "kanji": "系",
+        "reading": "けい",
+        "grade": 6
+      },
+      {
+        "kanji": "敬",
+        "reading": "うやまう",
+        "grade": 6
+      },
+      {
+        "kanji": "警",
+        "reading": "けい",
+        "grade": 6
+      },
+      {
+        "kanji": "劇",
+        "reading": "げき",
+        "grade": 6
+      },
+      {
+        "kanji": "激",
+        "reading": "はげしい",
+        "grade": 6
+      },
+      {
+        "kanji": "穴",
+        "reading": "あな",
+        "grade": 6
+      },
+      {
+        "kanji": "券",
+        "reading": "けん",
+        "grade": 6
+      },
+      {
+        "kanji": "絹",
+        "reading": "きぬ",
+        "grade": 6
+      },
+      {
+        "kanji": "権",
+        "reading": "けん",
+        "grade": 6
+      },
+      {
+        "kanji": "憲",
+        "reading": "けん",
+        "grade": 6
+      },
+      {
+        "kanji": "源",
+        "reading": "みなもと",
+        "grade": 6
+      },
+      {
+        "kanji": "厳",
+        "reading": "おごそか",
+        "grade": 6
+      },
+      {
+        "kanji": "己",
+        "reading": "おのれ",
+        "grade": 6
+      },
+      {
+        "kanji": "呼",
+        "reading": "よぶ",
+        "grade": 6
+      },
+      {
+        "kanji": "誤",
+        "reading": "あやまる",
+        "grade": 6
+      },
+      {
+        "kanji": "后",
+        "reading": "こう",
+        "grade": 6
+      },
+      {
+        "kanji": "孝",
+        "reading": "こう",
+        "grade": 6
+      },
+      {
+        "kanji": "皇",
+        "reading": "こう",
+        "grade": 6
+      },
+      {
+        "kanji": "紅",
+        "reading": "べに",
+        "grade": 6
+      },
+      {
+        "kanji": "降",
+        "reading": "おりる",
+        "grade": 6
+      },
+      {
+        "kanji": "鋼",
+        "reading": "はがね",
+        "grade": 6
+      },
+      {
+        "kanji": "刻",
+        "reading": "きざむ",
+        "grade": 6
+      },
+      {
+        "kanji": "穀",
+        "reading": "こく",
+        "grade": 6
+      },
+      {
+        "kanji": "骨",
+        "reading": "ほね",
+        "grade": 6
+      },
+      {
+        "kanji": "困",
+        "reading": "こまる",
+        "grade": 6
+      },
+      {
+        "kanji": "砂",
+        "reading": "すな",
+        "grade": 6
+      },
+      {
+        "kanji": "座",
+        "reading": "すわる",
+        "grade": 6
+      },
+      {
+        "kanji": "済",
+        "reading": "すむ",
+        "grade": 6
+      },
+      {
+        "kanji": "裁",
+        "reading": "たつ",
+        "grade": 6
+      },
+      {
+        "kanji": "策",
+        "reading": "さく",
+        "grade": 6
+      },
+      {
+        "kanji": "冊",
+        "reading": "さつ",
+        "grade": 6
+      },
+      {
+        "kanji": "蚕",
+        "reading": "かいこ",
+        "grade": 6
+      },
+      {
+        "kanji": "至",
+        "reading": "いたる",
+        "grade": 6
+      },
+      {
+        "kanji": "私",
+        "reading": "わたくし",
+        "grade": 6
+      },
+      {
+        "kanji": "姿",
+        "reading": "すがた",
+        "grade": 6
+      },
+      {
+        "kanji": "視",
+        "reading": "し",
+        "grade": 6
+      },
+      {
+        "kanji": "詞",
+        "reading": "し",
+        "grade": 6
+      },
+      {
+        "kanji": "誌",
+        "reading": "し",
+        "grade": 6
+      },
+      {
+        "kanji": "磁",
+        "reading": "じ",
+        "grade": 6
+      },
+      {
+        "kanji": "射",
+        "reading": "いる",
+        "grade": 6
+      },
+      {
+        "kanji": "捨",
+        "reading": "すてる",
+        "grade": 6
+      },
+      {
+        "kanji": "尺",
+        "reading": "しゃく",
+        "grade": 6
+      },
+      {
+        "kanji": "若",
+        "reading": "わかい",
+        "grade": 6
+      },
+      {
+        "kanji": "樹",
+        "reading": "じゅ",
+        "grade": 6
+      },
+      {
+        "kanji": "収",
+        "reading": "おさめる",
+        "grade": 6
+      },
+      {
+        "kanji": "宗",
+        "reading": "しゅう",
+        "grade": 6
+      },
+      {
+        "kanji": "就",
+        "reading": "つく",
+        "grade": 6
+      },
+      {
+        "kanji": "衆",
+        "reading": "しゅう",
+        "grade": 6
+      },
+      {
+        "kanji": "従",
+        "reading": "したがう",
+        "grade": 6
+      },
+      {
+        "kanji": "縦",
+        "reading": "たて",
+        "grade": 6
+      },
+      {
+        "kanji": "縮",
+        "reading": "ちぢむ",
+        "grade": 6
+      },
+      {
+        "kanji": "熟",
+        "reading": "うれる",
+        "grade": 6
+      },
+      {
+        "kanji": "純",
+        "reading": "じゅん",
+        "grade": 6
+      },
+      {
+        "kanji": "処",
+        "reading": "しょ",
+        "grade": 6
+      },
+      {
+        "kanji": "署",
+        "reading": "しょ",
+        "grade": 6
+      },
+      {
+        "kanji": "諸",
+        "reading": "しょ",
+        "grade": 6
+      },
+      {
+        "kanji": "除",
+        "reading": "のぞく",
+        "grade": 6
+      },
+      {
+        "kanji": "承",
+        "reading": "うけたまわる",
+        "grade": 6
+      },
+      {
+        "kanji": "将",
+        "reading": "しょう",
+        "grade": 6
+      },
+      {
+        "kanji": "傷",
+        "reading": "きず",
+        "grade": 6
+      },
+      {
+        "kanji": "障",
+        "reading": "さわる",
+        "grade": 6
+      },
+      {
+        "kanji": "蒸",
+        "reading": "むす",
+        "grade": 6
+      },
+      {
+        "kanji": "針",
+        "reading": "はり",
+        "grade": 6
+      },
+      {
+        "kanji": "仁",
+        "reading": "じん",
+        "grade": 6
+      },
+      {
+        "kanji": "垂",
+        "reading": "たれる",
+        "grade": 6
+      },
+      {
+        "kanji": "推",
+        "reading": "おす",
+        "grade": 6
+      },
+      {
+        "kanji": "寸",
+        "reading": "すん",
+        "grade": 6
+      },
+      {
+        "kanji": "盛",
+        "reading": "もる",
+        "grade": 6
+      },
+      {
+        "kanji": "聖",
+        "reading": "せい",
+        "grade": 6
+      },
+      {
+        "kanji": "誠",
+        "reading": "まこと",
+        "grade": 6
+      },
+      {
+        "kanji": "舌",
+        "reading": "した",
+        "grade": 6
+      },
+      {
+        "kanji": "宣",
+        "reading": "せん",
+        "grade": 6
+      },
+      {
+        "kanji": "専",
+        "reading": "もっぱら",
+        "grade": 6
+      },
+      {
+        "kanji": "泉",
+        "reading": "いずみ",
+        "grade": 6
+      },
+      {
+        "kanji": "洗",
+        "reading": "あらう",
+        "grade": 6
+      },
+      {
+        "kanji": "染",
+        "reading": "そめる",
+        "grade": 6
+      },
+      {
+        "kanji": "銭",
+        "reading": "ぜに",
+        "grade": 6
+      },
+      {
+        "kanji": "善",
+        "reading": "よい",
+        "grade": 6
+      },
+      {
+        "kanji": "奏",
+        "reading": "かなでる",
+        "grade": 6
+      },
+      {
+        "kanji": "窓",
+        "reading": "まど",
+        "grade": 6
+      },
+      {
+        "kanji": "創",
+        "reading": "つくる",
+        "grade": 6
+      },
+      {
+        "kanji": "装",
+        "reading": "よそおう",
+        "grade": 6
+      },
+      {
+        "kanji": "層",
+        "reading": "そう",
+        "grade": 6
+      },
+      {
+        "kanji": "操",
+        "reading": "みさお",
+        "grade": 6
+      },
+      {
+        "kanji": "蔵",
+        "reading": "くら",
+        "grade": 6
+      },
+      {
+        "kanji": "臓",
+        "reading": "ぞう",
+        "grade": 6
+      },
+      {
+        "kanji": "存",
+        "reading": "そん",
+        "grade": 6
+      },
+      {
+        "kanji": "尊",
+        "reading": "たっとい",
+        "grade": 6
+      },
+      {
+        "kanji": "退",
+        "reading": "しりぞく",
+        "grade": 6
+      },
+      {
+        "kanji": "宅",
+        "reading": "たく",
+        "grade": 6
+      },
+      {
+        "kanji": "担",
+        "reading": "かつぐ",
+        "grade": 6
+      },
+      {
+        "kanji": "探",
+        "reading": "さぐる",
+        "grade": 6
+      },
+      {
+        "kanji": "誕",
+        "reading": "たん",
+        "grade": 6
+      },
+      {
+        "kanji": "段",
+        "reading": "たん",
+        "grade": 6
+      },
+      {
+        "kanji": "暖",
+        "reading": "あたたか",
+        "grade": 6
+      },
+      {
+        "kanji": "値",
+        "reading": "ね",
+        "grade": 6
+      },
+      {
+        "kanji": "宙",
+        "reading": "ちゅう",
+        "grade": 6
+      },
+      {
+        "kanji": "忠",
+        "reading": "ちゅう",
+        "grade": 6
+      },
+      {
+        "kanji": "著",
+        "reading": "あらわす",
+        "grade": 6
+      },
+      {
+        "kanji": "庁",
+        "reading": "ちょう",
+        "grade": 6
+      },
+      {
+        "kanji": "頂",
+        "reading": "いただく",
+        "grade": 6
+      },
+      {
+        "kanji": "腸",
+        "reading": "ちょう",
+        "grade": 6
+      },
+      {
+        "kanji": "潮",
+        "reading": "しお",
+        "grade": 6
+      },
+      {
+        "kanji": "賃",
+        "reading": "ちん",
+        "grade": 6
+      },
+      {
+        "kanji": "痛",
+        "reading": "いたい",
+        "grade": 6
+      },
+      {
+        "kanji": "敵",
+        "reading": "かたき",
+        "grade": 6
+      },
+      {
+        "kanji": "展",
+        "reading": "てん",
+        "grade": 6
+      },
+      {
+        "kanji": "討",
+        "reading": "うつ",
+        "grade": 6
+      },
+      {
+        "kanji": "党",
+        "reading": "とう",
+        "grade": 6
+      },
+      {
+        "kanji": "糖",
+        "reading": "とう",
+        "grade": 6
+      },
+      {
+        "kanji": "届",
+        "reading": "とどける",
+        "grade": 6
+      },
+      {
+        "kanji": "難",
+        "reading": "かたい",
+        "grade": 6
+      },
+      {
+        "kanji": "乳",
+        "reading": "ちち",
+        "grade": 6
+      },
+      {
+        "kanji": "認",
+        "reading": "みとめる",
+        "grade": 6
+      },
+      {
+        "kanji": "納",
+        "reading": "おさめる",
+        "grade": 6
+      },
+      {
+        "kanji": "脳",
+        "reading": "のう",
+        "grade": 6
+      },
+      {
+        "kanji": "派",
+        "reading": "は",
+        "grade": 6
+      },
+      {
+        "kanji": "拝",
+        "reading": "おがむ",
+        "grade": 6
+      },
+      {
+        "kanji": "背",
+        "reading": "せ",
+        "grade": 6
+      },
+      {
+        "kanji": "肺",
+        "reading": "はい",
+        "grade": 6
+      },
+      {
+        "kanji": "俳",
+        "reading": "はい",
+        "grade": 6
+      },
+      {
+        "kanji": "班",
+        "reading": "はん",
+        "grade": 6
+      },
+      {
+        "kanji": "晩",
+        "reading": "ばん",
+        "grade": 6
+      },
+      {
+        "kanji": "否",
+        "reading": "いな",
+        "grade": 6
+      },
+      {
+        "kanji": "批",
+        "reading": "ひ",
+        "grade": 6
+      },
+      {
+        "kanji": "秘",
+        "reading": "ひめる",
+        "grade": 6
+      },
+      {
+        "kanji": "俵",
+        "reading": "たわら",
+        "grade": 6
+      },
+      {
+        "kanji": "腹",
+        "reading": "はら",
+        "grade": 6
+      },
+      {
+        "kanji": "奮",
+        "reading": "ふるう",
+        "grade": 6
+      },
+      {
+        "kanji": "並",
+        "reading": "なみ",
+        "grade": 6
+      },
+      {
+        "kanji": "陛",
+        "reading": "へい",
+        "grade": 6
+      },
+      {
+        "kanji": "閉",
+        "reading": "とじる",
+        "grade": 6
+      },
+      {
+        "kanji": "片",
+        "reading": "かた",
+        "grade": 6
+      },
+      {
+        "kanji": "補",
+        "reading": "おぎなう",
+        "grade": 6
+      },
+      {
+        "kanji": "暮",
+        "reading": "くれる",
+        "grade": 6
+      },
+      {
+        "kanji": "宝",
+        "reading": "たから",
+        "grade": 6
+      },
+      {
+        "kanji": "訪",
+        "reading": "おとずれる",
+        "grade": 6
+      },
+      {
+        "kanji": "亡",
+        "reading": "ない",
+        "grade": 6
+      },
+      {
+        "kanji": "忘",
+        "reading": "わすれる",
+        "grade": 6
+      },
+      {
+        "kanji": "棒",
+        "reading": "ぼう",
+        "grade": 6
+      },
+      {
+        "kanji": "枚",
+        "reading": "まい",
+        "grade": 6
+      },
+      {
+        "kanji": "幕",
+        "reading": "まく",
+        "grade": 6
+      },
+      {
+        "kanji": "密",
+        "reading": "みつ",
+        "grade": 6
+      },
+      {
+        "kanji": "盟",
+        "reading": "めい",
+        "grade": 6
+      },
+      {
+        "kanji": "模",
+        "reading": "も",
+        "grade": 6
+      },
+      {
+        "kanji": "訳",
+        "reading": "わけ",
+        "grade": 6
+      },
+      {
+        "kanji": "郵",
+        "reading": "ゆう",
+        "grade": 6
+      },
+      {
+        "kanji": "優",
+        "reading": "やさしい",
+        "grade": 6
+      },
+      {
+        "kanji": "預",
+        "reading": "あずける",
+        "grade": 6
+      },
+      {
+        "kanji": "幼",
+        "reading": "おさない",
+        "grade": 6
+      },
+      {
+        "kanji": "欲",
+        "reading": "ほっする",
+        "grade": 6
+      },
+      {
+        "kanji": "翌",
+        "reading": "よく",
+        "grade": 6
+      },
+      {
+        "kanji": "乱",
+        "reading": "みだれる",
+        "grade": 6
+      },
+      {
+        "kanji": "卵",
+        "reading": "たまご",
+        "grade": 6
+      },
+      {
+        "kanji": "覧",
+        "reading": "らん",
+        "grade": 6
+      },
+      {
+        "kanji": "裏",
+        "reading": "うら",
+        "grade": 6
+      },
+      {
+        "kanji": "律",
+        "reading": "りつ",
+        "grade": 6
+      },
+      {
+        "kanji": "臨",
+        "reading": "のぞむ",
+        "grade": 6
+      },
+      {
+        "kanji": "朗",
+        "reading": "ほがらか",
+        "grade": 6
+      },
+      {
+        "kanji": "論",
+        "reading": "ろん",
+        "grade": 6
+      }
+    ]
+  }
+}
